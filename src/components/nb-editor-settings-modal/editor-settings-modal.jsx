@@ -1684,6 +1684,15 @@ const EditorSettingsModal = props => {
                         preferences={props.preferences}
                         shortcutId="open-project-settings"
                     />
+                    <KeybindSetting
+                        name={<FormattedMessage
+                            defaultMessage="Peek at workspace"
+                            id="nb.editorSettings.keymap.peekAtWorkspace"
+                        />}
+                        onSetPreference={props.onSetPreference}
+                        preferences={props.preferences}
+                        shortcutId="peek-at-workspace"
+                    />
                 </Section>
                 <Section
                     title={<FormattedMessage
